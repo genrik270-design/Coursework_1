@@ -58,3 +58,4 @@ poetry run flake8 src/
 * **Интеграции**: Requests (HTTP-запросы к API ЦБ РФ и Yahoo Finance)
 * **Тестирование**: PyTest, Unittest.mock (имитация ответов сервера)
 * **Линтеры**: Flake8
+* 
